@@ -9,7 +9,7 @@ It patches the chromedriver binary (CDC / `test-type=webdriver`) and injects pag
 ## Installation
 
 ```bash
-pip install git+https://github.com/lovebrownie/undetected.git
+pip install undetected
 ```
 
 ## Simple Usage
